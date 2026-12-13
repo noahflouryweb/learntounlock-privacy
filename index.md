@@ -1,12 +1,14 @@
 # Règles de confidentialité — LearnToUnlock
 
-Dernière mise à jour : 2 décembre 2026. Éditeur : Noah Floury. Contact : learntounlock.apps@gmail.com
+Dernière mise à jour : 7 décembre 2026. Éditeur : Noah Floury. Contact : learntounlock.apps@gmail.com
 
 LearnToUnlock ne demande aucun compte et n'affiche aucune publicité.
 
 Données sur ton téléphone uniquement : ta progression, tes listes, tes réglages et la liste des applis verrouillées sont enregistrés sur ton téléphone. Ils ne sont envoyés à personne. Désinstaller l'appli les efface.
 
 Accès aux données d'utilisation : l'appli s'en sert seulement pour savoir quelle appli est ouverte, afin d'afficher les exercices quand une appli verrouillée s'ouvre. Cette information reste sur le téléphone.
+
+Sur iPhone : le blocage passe par Temps d'écran d'Apple (Family Controls). Tu choisis les applis dans l'écran d'Apple ; l'appli ne reçoit que des jetons anonymes, sans savoir de quelles applis il s'agit ni ce que tu y fais. Rien de tout cela ne quitte le téléphone.
 
 Superposition et notification : utilisées pour afficher l'écran d'exercices et signaler que le blocage est actif.
 
